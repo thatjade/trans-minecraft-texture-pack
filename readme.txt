@@ -1,5 +1,5 @@
 Updated to make the Hearts work again! The Title now also has been fixed!
-The Resource Pack shows as in 1.12.3 as compatible.
+The Resource Pack shows as in 26.4 as compatible.
 
 
 
